@@ -1,0 +1,15 @@
+{
+	"name": "rinkiadfgit",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "fae5e680-1638-4883-b1eb-fc088707f712",
+		"tenantId": "c6157e25-51d2-4bf7-bff7-6b5ed5b522e0"
+	}
+}
